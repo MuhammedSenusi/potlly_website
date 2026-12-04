@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { PageHero } from "@/components/site/page-hero";
 import { Container, Eyebrow } from "@/components/ui/layout";
 import { ButtonLink } from "@/components/ui/button";
 import { IconArrowRight } from "@/components/ui/icons";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
     "Why Potlly exists: a simple way to find local Nigerian and West African food entrepreneurs and small kitchens across the GTA, without commissions, markups or anything standing between a food entrepreneur and a customer.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 const principles = [
   {

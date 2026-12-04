@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/site/page-hero";
@@ -10,12 +11,12 @@ import { KitchenProfileScreen } from "@/components/app-ui/screens";
 import { IconArrowRight, IconCheck, IconMail } from "@/components/ui/icons";
 import { site } from "@/constants/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Become a kitchen",
   description:
     "Join Potlly as a local Nigerian or West African food entrepreneur and reach hungry people across the GTA. Create a kitchen profile, publish your menu and prices, set your delivery area, and take orders in the app. Free to list, no commission.",
-  alternates: { canonical: "/become-a-kitchen" },
-};
+  path: "/become-a-kitchen",
+});
 
 const checklist = [
   "A phone number you can be reached on",
