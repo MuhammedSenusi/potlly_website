@@ -237,3 +237,35 @@ export function IconMail(props: IconProps) {
     </Base>
   );
 }
+
+export function IconChart(props: IconProps) {
+  return (
+    <Base {...props}>
+      <path d="M4 20h16" />
+      <path d="M7 16v-5" />
+      <path d="M12 16V6" />
+      <path d="M17 16v-8" />
+    </Base>
+  );
+}
+
+export function IconBox(props: IconProps) {
+  return (
+    <Base {...props}>
+      <path d="m12 3 8 4.2v9.6L12 21l-8-4.2V7.2Z" />
+      <path d="m4 7.2 8 4.3 8-4.3" />
+      <path d="M12 11.5V21" />
+    </Base>
+  );
+}
+
+export function IconStore(props: IconProps) {
+  return (
+    <Base {...props}>
+      <path d="M4 9.5 5.5 4h13L20 9.5" />
+      <path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0" />
+      <path d="M5.5 12.5V20h13v-7.5" />
+      <path d="M10 20v-4h4v4" />
+    </Base>
+  );
+}

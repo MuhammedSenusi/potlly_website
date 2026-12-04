@@ -8,12 +8,15 @@ export function PageHero({
   lead,
   children,
   meta,
+  aside,
 }: {
   eyebrow: string;
   title: string;
   lead?: ReactNode;
   children?: ReactNode;
   meta?: string;
+  /** Optional visual shown beside the text on wide screens. */
+  aside?: ReactNode;
 }) {
   return (
     <section className="relative isolate overflow-hidden pb-14 pt-14 sm:pb-16 sm:pt-20">
@@ -22,12 +25,15 @@ export function PageHero({
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(110%_80%_at_70%_-15%,#ffe9d2_0%,#fdf6ec_40%,#fdfaf5_72%)]"
       />
       <div aria-hidden="true" className="grain pointer-events-none absolute inset-0 -z-10" />
-      <Container>
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h1 className="mt-4 max-w-3xl text-h1 text-ink">{title}</h1>
-        {lead ? <p className="mt-5 max-w-2xl text-lead text-ink-2">{lead}</p> : null}
-        {meta ? <p className="mt-6 text-[0.875rem] text-ink-3">{meta}</p> : null}
-        {children ? <div className="mt-8">{children}</div> : null}
+      <Container className={aside ? "grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-14" : ""}>
+        <div>
+          <Eyebrow>{eyebrow}</Eyebrow>
+          <h1 className="mt-4 max-w-3xl text-h1 text-ink">{title}</h1>
+          {lead ? <p className="mt-5 max-w-2xl text-lead text-ink-2">{lead}</p> : null}
+          {meta ? <p className="mt-6 text-[0.875rem] text-ink-3">{meta}</p> : null}
+          {children ? <div className="mt-8">{children}</div> : null}
+        </div>
+        {aside}
       </Container>
     </section>
   );

@@ -47,6 +47,7 @@ export const nav = {
   ],
   company: [
     { label: "About", href: "/about" },
+    { label: "Potlly for Business", href: "/business" },
     { label: "Contact", href: "/contact" },
     { label: "Help", href: "/contact#help" },
   ],
