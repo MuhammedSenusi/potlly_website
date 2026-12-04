@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 /**
  * Scroll-reveal, done once for the whole page instead of per-component state.
@@ -8,8 +9,13 @@ import { useEffect } from "react";
  * The hiding rule lives behind `html.js-reveal`, which is only added here — so
  * without JS, or with `prefers-reduced-motion`, every section renders visible
  * from the first paint and nothing is ever stranded off-screen.
+ *
+ * The layout stays mounted across client-side navigation, so the effect re-runs
+ * on every route change to pick up the new page's `[data-reveal]` elements.
  */
 export function Reveal() {
+  const pathname = usePathname();
+
   useEffect(() => {
     const root = document.documentElement;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -42,7 +48,7 @@ export function Reveal() {
       io.disconnect();
       root.classList.remove("js-reveal");
     };
-  }, []);
+  }, [pathname]);
 
   return null;
 }
