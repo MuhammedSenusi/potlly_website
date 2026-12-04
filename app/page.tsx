@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/site/json-ld";
-import { DiscoveryProvider } from "@/components/marketing/discovery-context";
 import { Hero } from "@/components/marketing/hero";
 import { Manifesto } from "@/components/marketing/manifesto";
 import { Moments } from "@/components/marketing/moments";
 import { Community } from "@/components/marketing/community";
-import { Discovery } from "@/components/marketing/discovery";
 import { Reviews } from "@/components/marketing/reviews";
 import { Practical } from "@/components/marketing/practical";
 import { AppPromo } from "@/components/marketing/app-promo";
@@ -74,13 +72,10 @@ export default function HomePage() {
       <Manifesto />
       <Moments />
       <Community />
-      {/* Then the food itself, the proof, and the practical bits. */}
-      <DiscoveryProvider>
-        <Discovery />
-      </DiscoveryProvider>
+      {/* Then the product itself (the app and the web app), the proof, and the practical bits. */}
+      <AppPromo />
       <Reviews />
       <Practical />
-      <AppPromo />
       <CookInvite />
       <FinalCta />
     </>

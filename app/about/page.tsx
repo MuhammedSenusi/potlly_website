@@ -159,8 +159,8 @@ export default function AboutPage() {
               <span className="text-ink/45">And the cook who makes it all taste like home.</span>
             </h2>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
-              <ButtonLink href="/#discover" size="lg">
-                Find a plate near you
+              <ButtonLink href="/#app" size="lg">
+                Get Potlly
                 <IconArrowRight className="size-[1.15rem]" />
               </ButtonLink>
               <ButtonLink href="/become-a-kitchen" variant="secondary" size="lg">

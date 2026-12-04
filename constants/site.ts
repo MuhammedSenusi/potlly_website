@@ -30,17 +30,16 @@ export const site = {
 
 export const nav = {
   primary: [
-    { label: "Find food", href: "/#discover" },
+    { label: "Get the app", href: "/#app" },
     { label: "How it works", href: "/how-it-works" },
     { label: "For kitchens", href: "/become-a-kitchen" },
     { label: "About", href: "/about" },
   ],
   explore: [
-    { label: "Find food", href: "/#discover" },
+    { label: "Get the app", href: "/#app" },
     { label: "Order on the web", href: "https://app.potlly.com" },
-    { label: "Kitchens", href: "/#kitchens" },
-    { label: "Popular dishes", href: "/#discover" },
-    { label: "Top rated", href: "/#reviews" },
+    { label: "Reviews", href: "/#reviews" },
+    { label: "How it works", href: "/how-it-works" },
   ],
   kitchens: [
     { label: "List your kitchen", href: "/become-a-kitchen" },

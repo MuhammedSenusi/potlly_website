@@ -58,24 +58,14 @@ export function Hero() {
           </p>
 
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
-            <ButtonLink href="#discover" size="lg">
-              Find a plate near you
+            <ButtonLink href={site.webApp} size="lg">
+              Order on the web
               <IconArrowRight className="size-[1.15rem]" />
             </ButtonLink>
             <ButtonLink href={appHref} variant="secondary" size="lg">
-              Get the app
+              Get the iPhone app
             </ButtonLink>
           </div>
-          <p className="mt-5 text-[0.9375rem] text-ink-3">
-            Prefer a browser?{" "}
-            <a
-              href={site.webApp}
-              className="font-semibold text-ember-dark underline decoration-ember/30 underline-offset-4"
-            >
-              Order on the web
-            </a>
-            .
-          </p>
         </div>
 
         {/* A swipeable rail on phones, a staggered row of three from sm up. */}

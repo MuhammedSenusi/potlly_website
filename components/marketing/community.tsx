@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { Container, Eyebrow } from "@/components/ui/layout";
-import { kitchens } from "@/constants/content";
 
 /**
  * The human middle of the page: the people behind the food. Photography and
@@ -56,34 +55,6 @@ export function Community() {
           </div>
         </div>
 
-        {/* Kitchens rail — real listings, so the story lands on something concrete */}
-        <div className="mt-16 sm:mt-20" id="kitchens">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <h3 className="font-headline text-h3 text-ink">Meet a few of the kitchens</h3>
-            <p className="text-[0.875rem] text-ink-3">Sample kitchens, to show what you&rsquo;ll find</p>
-          </div>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {kitchens.map((k) => (
-              <li
-                key={k.id}
-                className="flex items-center gap-3.5 rounded-card border border-line bg-white p-3 shadow-[var(--shadow-sm)] transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-[var(--shadow-card)]"
-              >
-                <div className="relative size-16 shrink-0 overflow-hidden rounded-xl bg-sand">
-                  <Image src={k.image} alt="" fill sizes="64px" className="object-cover" />
-                </div>
-                <div className="min-w-0">
-                  <p className="truncate font-headline text-[1rem] font-bold text-ink">{k.name}</p>
-                  <p className="truncate text-[0.8125rem] text-ink-3">
-                    {k.cook} · {k.area}
-                  </p>
-                  <p className="mt-1 truncate text-[0.8125rem] font-semibold text-ink-2">
-                    {k.specialties[0]} · {k.rating.toFixed(1)} ★
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
       </Container>
     </section>
   );

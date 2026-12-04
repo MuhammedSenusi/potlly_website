@@ -201,16 +201,16 @@ export function FinalCta() {
                 Come home hungry.
               </h2>
               <p className="mt-5 text-lead text-white/70">
-                A taste of home is closer than you think. Find the cook who makes it.
+                A taste of home is closer than you think. Open Potlly and find the cook who makes it.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <ButtonLink href="#discover" size="lg">
-                Find a plate near you
+              <ButtonLink href={site.webApp} size="lg">
+                Order on the web
                 <IconArrowRight className="size-[1.15rem]" />
               </ButtonLink>
               <ButtonLink href={site.apps.ios ?? "#app"} variant="onDark" size="lg">
-                Get the app
+                Get the iPhone app
               </ButtonLink>
             </div>
           </div>

@@ -88,8 +88,8 @@ export default function HowItWorksPage() {
         lead="Potlly is deliberately simple: it helps you find the right kitchen, then lets you order from it and follow the order to your door."
       >
         <div className="flex flex-wrap gap-3">
-          <ButtonLink href="/#discover" size="lg">
-            Find food near you
+          <ButtonLink href="/#app" size="lg">
+            Get Potlly
             <IconArrowRight className="size-[1.15rem]" />
           </ButtonLink>
           <ButtonLink href="/become-a-kitchen" variant="secondary" size="lg">
