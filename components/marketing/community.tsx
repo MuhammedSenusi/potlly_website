@@ -3,8 +3,8 @@ import { Container, Eyebrow } from "@/components/ui/layout";
 import { kitchens } from "@/constants/content";
 
 /**
- * The human middle of the page: an editorial photo grid, not a feature list.
- * Photography carries this section, so the copy stays out of its way.
+ * The human middle of the page: the people behind the food. Photography and
+ * story carry it; the practical promises live in the Practical section.
  */
 export function Community() {
   return (
@@ -12,50 +12,39 @@ export function Community() {
       <Container>
         <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:items-center lg:gap-16">
           <div className="max-w-xl">
-            <Eyebrow>Local food entrepreneurs</Eyebrow>
-            <h2 className="mt-4 text-h2 text-ink">Good food starts locally.</h2>
-            <p className="mt-5 text-lead text-ink-2">
-              Behind every kitchen is someone who cares about what they serve. Discover local food entrepreneurs,
-              support small kitchens, and enjoy food made with care.
+            <Eyebrow>The cooks</Eyebrow>
+            <h2 className="mt-4 font-headline text-[clamp(2.25rem,1.3rem+3.6vw,4.25rem)] font-bold leading-[1] tracking-[-0.04em] text-ink">
+              Made by someone. Not something.
+            </h2>
+            <p className="mt-6 text-lead text-ink-2">
+              Every plate on Potlly comes from a real person&rsquo;s kitchen. An aunty who learned
+              from her grandmother. A mum who cooks for the whole street at Christmas. They cook
+              the way they were taught, because they know exactly who they&rsquo;re cooking for.
             </p>
             <p className="mt-5 text-[1rem] leading-relaxed text-ink-2">
-              Most of the kitchens on Potlly started the same way — cooking for family, then for
-              friends, then for a WhatsApp group that got too big to manage. Potlly gives that
-              cooking a proper front door: a profile, a menu, a price list and a way to be found by
-              the people who want a plate of home.
+              Most of them started the same way: cooking for family, then for friends, then for a
+              WhatsApp group that got too big to manage. Potlly gives that cooking a front door,
+              so the people missing home can find it.
             </p>
-
-            <ul className="mt-9 grid gap-5 sm:grid-cols-3">
-              {[
-                ["Cooked to order", "Nothing sits under a heat lamp."],
-                ["Priced by the entrepreneur", "Potlly does not mark anything up."],
-                ["Paid direct", "e-Transfer or cash, settled with the food entrepreneur."],
-              ].map(([t, s]) => (
-                <li key={t}>
-                  <p className="font-headline text-[1rem] font-bold text-ink">{t}</p>
-                  <p className="mt-1 text-[0.875rem] text-ink-3">{s}</p>
-                </li>
-              ))}
-            </ul>
           </div>
 
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
             <div className="flex flex-col gap-3 pt-8 sm:gap-4">
               <Photo
-                src="/food/story-pot.webp"
-                alt="A local food entrepreneur stirring Nigerian stew in a clean commercial kitchen"
+                src="/food/story-hands.webp"
+                alt="A cook chopping fresh peppers, onions and greens"
                 ratio="aspect-[4/5]"
               />
               <Photo
-                src="/food/story-table.webp"
-                alt="Jollof rice, plantain, chicken and vegetables being packed at a commercial prep counter"
+                src="/food/dish-moi-moi.webp"
+                alt="Moi moi served with fish and boiled egg"
                 ratio="aspect-square"
               />
             </div>
             <div className="flex flex-col gap-3 sm:gap-4">
               <Photo
-                src="/food/story-hands.webp"
-                alt="A local food entrepreneur preparing fresh vegetables at a stainless-steel workstation"
+                src="/food/dish-efo-riro.webp"
+                alt="Efo riro with fried mackerel and cow skin"
                 ratio="aspect-square"
               />
               <Photo
@@ -70,8 +59,8 @@ export function Community() {
         {/* Kitchens rail — real listings, so the story lands on something concrete */}
         <div className="mt-16 sm:mt-20" id="kitchens">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h3 className="font-headline text-h3 text-ink">Kitchens across the GTA</h3>
-            <p className="text-[0.875rem] text-ink-3">Six of the kitchens currently listed</p>
+            <h3 className="font-headline text-h3 text-ink">Meet a few of the kitchens</h3>
+            <p className="text-[0.875rem] text-ink-3">Sample kitchens, to show what you&rsquo;ll find</p>
           </div>
           <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {kitchens.map((k) => (

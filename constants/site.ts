@@ -1,9 +1,9 @@
 /** Single place to change brand-level facts, links and contact details. */
 export const site = {
   name: "Potlly",
-  tagline: "Nigerian & West African food from local food entrepreneurs",
+  tagline: "Taste home: Nigerian & African food near you in Canada",
   description:
-    "Find Nigerian and West African meals from local food entrepreneurs and small kitchens across the Greater Toronto Area. Browse menus, see real prices, and order straight from the kitchen.",
+    "Jollof, egusi, suya and more, cooked by Nigerian and African cooks near you, anywhere in Canada. Find the dish you've been missing and order straight from the kitchen.",
   /** Used for canonical URLs, sitemap and Open Graph. */
   url: "https://potlly.com",
   locale: "en_CA",

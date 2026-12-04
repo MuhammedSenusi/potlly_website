@@ -5,11 +5,13 @@ import { Container, Eyebrow } from "@/components/ui/layout";
 import { IconArrowLeft, IconArrowRight, IconPin, IconSearch } from "@/components/ui/icons";
 import { categories, dishes } from "@/constants/content";
 import { DishCard } from "./cards";
+import { DishSearch } from "./dish-search";
 import { useDiscovery } from "./discovery-context";
 
 /**
- * The marketplace preview. Category chips and the hero search both filter this
- * grid for real, so the section behaves like the product it is advertising.
+ * The marketplace preview, placed after the story so the reader arrives hungry.
+ * The search and the category chips both filter this grid for real, so the
+ * section behaves like the product it is advertising.
  */
 export function Discovery() {
   const { query, area, category, setQuery, setCategory } = useDiscovery();
@@ -39,17 +41,17 @@ export function Discovery() {
       <Container>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-xl">
-            <Eyebrow>Nearby right now</Eyebrow>
+            <Eyebrow>Cooking near you</Eyebrow>
             <h2
               tabIndex={-1}
               data-results-heading
               className="mt-4 text-h2 text-ink outline-none"
             >
-              What&rsquo;s cooking near you?
+              Hungry yet?
             </h2>
             <p className="mt-4 text-lead text-ink-2">
-              A live look at the kind of listings on Potlly. Every dish shows the kitchen, the real
-              price and how far away it is.
+              Search for the dish you&rsquo;ve been missing. Every plate shows who cooked it, what
+              it costs and how far it has to travel.
             </p>
           </div>
 
@@ -75,6 +77,10 @@ export function Discovery() {
               <span className="sr-only">Scroll dishes right</span>
             </button>
           </div>
+        </div>
+
+        <div className="mt-8 max-w-3xl">
+          <DishSearch />
         </div>
 
         {/* Category chips */}

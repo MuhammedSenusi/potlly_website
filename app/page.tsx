@@ -3,13 +3,15 @@ import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/site/json-ld";
 import { DiscoveryProvider } from "@/components/marketing/discovery-context";
 import { Hero } from "@/components/marketing/hero";
-import { Discovery } from "@/components/marketing/discovery";
-import { HowItWorks } from "@/components/marketing/how-it-works";
-import { ProductShowcase, KitchenProfileShowcase } from "@/components/marketing/product-showcase";
+import { Manifesto } from "@/components/marketing/manifesto";
+import { Moments } from "@/components/marketing/moments";
 import { Community } from "@/components/marketing/community";
-import { CustomerBenefits, KitchenBenefits, FinalCta } from "@/components/marketing/benefits";
+import { Discovery } from "@/components/marketing/discovery";
 import { Reviews } from "@/components/marketing/reviews";
+import { Practical } from "@/components/marketing/practical";
 import { AppPromo } from "@/components/marketing/app-promo";
+import { CookInvite } from "@/components/marketing/cook-invite";
+import { FinalCta } from "@/components/marketing/benefits";
 import { site } from "@/constants/site";
 
 export const metadata: Metadata = pageMetadata({
@@ -38,7 +40,7 @@ const jsonLd = {
       name: site.name,
       url: site.url,
       description:
-        "A marketplace that helps people across the Greater Toronto Area find local Nigerian and West African food entrepreneurs and small kitchens nearby, and helps those kitchens list their menus.",
+        "A marketplace that helps people across Canada find local Nigerian and African food entrepreneurs and small kitchens nearby, and helps those kitchens list their menus.",
       email: site.contact.general,
       logo: {
         "@type": "ImageObject",
@@ -46,10 +48,7 @@ const jsonLd = {
         width: 512,
         height: 512,
       },
-      areaServed: {
-        "@type": "AdministrativeArea",
-        name: "Greater Toronto Area, Ontario, Canada",
-      },
+      areaServed: { "@type": "Country", name: "Canada" },
       sameAs: [...(site.apps.ios ? [site.apps.ios] : []), ...site.socials.map((s) => s.href)],
     },
     {
@@ -70,18 +69,19 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={jsonLd} />
+      {/* Feeling first: the story, the people it is for, the people who cook. */}
+      <Hero />
+      <Manifesto />
+      <Moments />
+      <Community />
+      {/* Then the food itself, the proof, and the practical bits. */}
       <DiscoveryProvider>
-        <Hero />
         <Discovery />
       </DiscoveryProvider>
-      <HowItWorks />
-      <ProductShowcase />
-      <KitchenProfileShowcase />
-      <Community />
-      <CustomerBenefits />
-      <KitchenBenefits />
       <Reviews />
+      <Practical />
       <AppPromo />
+      <CookInvite />
       <FinalCta />
     </>
   );

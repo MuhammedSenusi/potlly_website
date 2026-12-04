@@ -66,18 +66,18 @@ export function AppPromo() {
             <div className="pb-12 lg:pb-24">
               <Eyebrow tone="light">Get the app</Eyebrow>
               <h2 className="mt-4 text-h2 text-white">
-                Your next favorite meal is closer than you think.
+                Home, in your pocket.
               </h2>
               <p className="mt-5 max-w-md text-lead text-white/65">
-                Search dishes, open kitchen profiles, save what you love and order from a food entrepreneur — all
-                from your phone.
+                Find the dish you&rsquo;ve been missing, save the cooks you love, and follow every
+                order from their kitchen to your door.
               </p>
 
               <ul className="mt-7 flex flex-col gap-2.5">
                 {[
-                  "Browse without an account, order when you are ready",
-                  "Favorites that follow you across devices",
-                  "Kitchen tools for food entrepreneurs, in the same app",
+                  "Browse free, order when you're ready",
+                  "Your favourite cooks, one tap away",
+                  "Every order followed, start to finish",
                 ].map((t) => (
                   <li key={t} className="flex items-center gap-2.5 text-[0.9375rem] text-white/70">
                     <IconCheck className="size-4 shrink-0 text-amber" strokeWidth={2.4} />
