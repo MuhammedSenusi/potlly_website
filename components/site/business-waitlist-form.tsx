@@ -34,6 +34,17 @@ export function BusinessWaitlistForm() {
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setStatus("submitting");
+
+    // Local testing only: /business?waitlist=success or ?waitlist=error fakes the
+    // Netlify response, which does not exist on a dev server. Removed from production builds.
+    if (process.env.NODE_ENV !== "production") {
+      const mock = new URLSearchParams(window.location.search).get("waitlist");
+      if (mock === "success" || mock === "error") {
+        setTimeout(() => setStatus(mock), 600);
+        return;
+      }
+    }
+
     try {
       const data = new FormData(event.currentTarget);
       const res = await fetch("/", {

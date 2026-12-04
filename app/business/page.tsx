@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/site/page-hero";
+import { BrowserFrame } from "@/components/site/browser-frame";
 import { BusinessWaitlistForm } from "@/components/site/business-waitlist-form";
 import { ButtonLink } from "@/components/ui/button";
 import { Container, Eyebrow } from "@/components/ui/layout";
@@ -109,6 +110,17 @@ export default function BusinessPage() {
         eyebrow="Potlly for Business · Coming soon"
         title="Run your kitchen. Own your numbers."
         lead="Potlly for Business helps food businesses manage everything from taking orders and processing payments to monitoring inventory, managing employees and understanding how the business is performing."
+        aside={
+          <BrowserFrame
+            src="/business/dashboard-reports.webp"
+            alt="The Potlly for Business dashboard on its Reports page: net sales, order count, average order and total collected for the last 30 days, above a day-by-day sales table"
+            width={1800}
+            height={975}
+            sizes="(min-width: 1024px) 40rem, 100vw"
+            priority
+            caption="Preview of the dashboard, shown with sample data."
+          />
+        }
       >
         <div className="flex flex-wrap gap-3">
           <ButtonLink href="#waitlist" size="lg">
@@ -231,6 +243,15 @@ export default function BusinessPage() {
                 </li>
               ))}
             </ul>
+            <BrowserFrame
+              src="/business/dashboard-recipes.webp"
+              alt="The Recipes and food cost page of the Potlly for Business dashboard: average food cost, dishes over target, and each dish with its price, ingredient cost, food cost percentage and gross profit"
+              width={1800}
+              height={975}
+              sizes="(min-width: 1024px) 36rem, 0px"
+              caption="Food cost for every dish, shown with sample data."
+              className="mt-10 hidden lg:block"
+            />
           </div>
           <div className="w-full lg:justify-self-end">
             <BusinessWaitlistForm />
